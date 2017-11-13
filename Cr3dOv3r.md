@@ -1,4 +1,3 @@
-# Cr3dOv3r
 **Your best friend in emails credential reuse attacks.**
 
 Cr3dOv3r simply you give it an email then it does two simple jobs (but useful) :
