@@ -67,4 +67,20 @@ custom_websites = {
 ```
 - Next, start the tool and try it yourself 😄 
 
+# New in version 0.2
+## Adding websites that using post requests
+The same as before you have (url,e_form,p_form) as before but with a new key "verfiy" that it's value is list of words that if exist in the response page after submitting then login is not successful example : 
+```
+mediafire = { "url":"https://www.mediafire.com/dynamic/client_login/mediafire.php" ,
+	"e_form":"login_email" ,
+	"p_form":"login_pass",
+	"verfiy":["login"]#After submitting if this words exist in the response page then login not successful
+	 }
+```
+After that add the website to "req_websites" dictionary example : 
+```
+req_websites = { "Mediafire":mediafire
+}
+```
+
 **As you can see it's very simple any problem you can open an issue from** [Here](https://github.com/D4Vinci/Cr3dOv3r/issues) **And remember pull requests are always welcomed 😄**
